@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About - 灵感岛</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      background: #f0f4f8;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      padding: 20px;
+    }
+    .card {
+      max-width: 640px;
+      width: 100%;
+      background: #ffffff;
+      border-radius: 28px;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.06);
+      padding: 48px 40px 44px;
+      transition: all 0.2s;
+    }
+    h1 {
+      font-size: 40px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      color: #1e293b;
+      margin-bottom: 8px;
+      line-height: 1.2;
+    }
+    .tagline {
+      font-size: 18px;
+      font-weight: 400;
+      color: #5b6778;
+      border-left: 4px solid #8b5cf6;
+      padding-left: 16px;
+      margin-bottom: 36px;
+      line-height: 1.5;
+    }
+    .feature-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .feature-item {
+      background: #f8fafc;
+      border-radius: 16px;
+      padding: 16px 20px;
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      border: 1px solid #eef2f6;
+      transition: background 0.15s;
+    }
+    .feature-item:hover {
+      background: #f1f5f9;
+    }
+    .feature-emoji {
+      font-size: 26px;
+      line-height: 1.4;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+    .feature-text {
+      font-size: 16px;
+      font-weight: 500;
+      color: #1e293b;
+      line-height: 1.5;
+    }
+    .feature-desc {
+      font-size: 14px;
+      font-weight: 400;
+      color: #64748b;
+      margin-top: 4px;
+      line-height: 1.4;
+    }
+    hr {
+      margin: 32px 0 0;
+      border: none;
+      border-top: 1px solid #e9edf2;
+    }
+    .footer-note {
+      margin-top: 12px;
+      font-size: 12px;
+      color: #94a3b8;
+      text-align: right;
+      letter-spacing: 0.5px;
+    }
+  </style>
+</head>
+<body>
+<div class="card">
+  <h1>灵感岛</h1>
+  <div class="tagline">捕捉灵感，让创意自然生长</div>
+
+  <ul class="feature-list">
+    <li class="feature-item">
+      <span class="feature-emoji">🧠</span>
+      <div>
+        <div class="feature-text">智能碎片整理</div>
+        <div class="feature-desc">自动将你的零散想法归类，形成清晰的知识地图</div>
+      </div>
+    </li>
+    <li class="feature-item">
+      <span class="feature-emoji">⚡</span>
+      <div>
+        <div class="feature-text">极速云端同步</div>
+        <div class="feature-desc">跨设备实时存取，随时随地捕获灵感瞬间</div>
+      </div>
+    </li>
+    <li class="feature-item">
+      <span class="feature-emoji">🎨</span>
+      <div>
+        <div class="feature-text">沉浸式创作空间</div>
+        <div class="feature-desc">无干扰编辑器 + 丰富主题，专注你的每一个想法</div>
+      </div>
+    </li>
+  </ul>
+
+  <hr>
+  <div class="footer-note">✦ 让灵感不再流浪</div>
+</div>
+</body>
+</html>
