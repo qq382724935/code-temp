@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>code-temp · 立即开始</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            background: #f5f7fb;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            color: #1a2332;
+        }
+        .container {
+            text-align: center;
+            padding: 2rem;
+            max-width: 640px;
+            width: 100%;
+        }
+        .logo-placeholder {
+            width: 72px;
+            height: 72px;
+            background: #3b82f6;
+            border-radius: 18px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 2rem;
+            box-shadow: 0 8px 20px rgba(59, 130, 246, 0.15);
+        }
+        .logo-placeholder span {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #ffffff;
+            letter-spacing: -0.02em;
+        }
+        h1 {
+            font-size: 2.8rem;
+            font-weight: 800;
+            letter-spacing: -0.03em;
+            margin-bottom: 0.6rem;
+            line-height: 1.2;
+            color: #0b1622;
+        }
+        .tagline {
+            font-size: 1.25rem;
+            color: #4b5876;
+            margin-bottom: 2.5rem;
+            font-weight: 450;
+            letter-spacing: -0.01em;
+            max-width: 420px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .cta-button {
+            display: inline-block;
+            background: #3b82f6;
+            color: #ffffff;
+            font-size: 1.2rem;
+            font-weight: 600;
+            padding: 0.9rem 3.2rem;
+            border-radius: 60px;
+            text-decoration: none;
+            box-shadow: 0 4px 12px rgba(59, 130, 246, 0.25);
+            transition: background 0.15s, transform 0.1s, box-shadow 0.15s;
+            border: none;
+            cursor: pointer;
+        }
+        .cta-button:hover {
+            background: #2563eb;
+            box-shadow: 0 6px 18px rgba(59, 130, 246, 0.35);
+            transform: scale(1.02);
+        }
+        .cta-button:active {
+            background: #1d4ed8;
+            transform: scale(0.97);
+        }
+        .footnote {
+            margin-top: 3rem;
+            font-size: 0.9rem;
+            color: #8893a8;
+        }
+        .footnote a {
+            color: #3b82f6;
+            text-decoration: none;
+            border-bottom: 1px dotted #b0c4e8;
+        }
+        .footnote a:hover {
+            border-bottom-color: #3b82f6;
+        }
+        hr {
+            border: none;
+            border-top: 1px solid #dfe6f0;
+            margin: 1.8rem 0 1.2rem;
+            width: 80px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0,0,0,0);
+            white-space: nowrap;
+            border: 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="logo-placeholder" aria-hidden="true">
+            <span>C</span>
+        </div>
+
+        <h1>code-temp</h1>
+
+        <p class="tagline">
+            AI 平台 · 快速验证
+        </p>
+
+        <a href="#start" class="cta-button" id="mainCta">
+            开始使用
+        </a>
+
+        <div id="start" style="height: 0; overflow: hidden; visibility: hidden;" aria-hidden="true"></div>
+
+        <hr aria-hidden="true" />
+        <div class="footnote">
+            <span>静态着陆页 · 自包含 HTML</span>
+            <br />
+            <span style="font-size:0.85rem;">仓库根目录 · 无需构建</span>
+        </div>
+    </div>
+
+    <script>
+        (function() {
+            var btn = document.getElementById('mainCta');
+            if (btn) {
+                btn.addEventListener('click', function(e) {
+                    console.log('[着陆页] 点击“开始使用” – 可替换为实际跳转逻辑');
+                });
+            }
+        })();
+    </script>
+</body>
+</html>
